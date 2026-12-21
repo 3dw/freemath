@@ -2,7 +2,7 @@
 .hello
   #ad
     a(href="https://www.alearn.org.tw", target="_blank", rel="noopener noreferrer")
-      img.ad(src="/ad-be.jpg" :alt="sify('按此瞭解更多')")
+      img.ad(src="/logo_recovered.jpg" :alt="sify('按此瞭解更多')")
       | {{ sify('自主學習進促進會製作') }}
 </template>
 
